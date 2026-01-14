@@ -9,5 +9,106 @@
     />
     <title>Form Rokok</title>
   </head>
-  <body></body>
+  <body>
+    <script>
+      const h1 = document.createElement("h1");
+      h1.textContent = "Form Survey Perokok";
+
+      const div1 = document.createElement("div");
+      const form = document.createElement("form");
+
+      const labelNama = document.createElement("label");
+      labelNama.setAttribute("for", "nama");
+      labelNama.textContent = "Siapa nama anda?";
+      labelNama.style.display = "flex";
+      const inputNama = document.createElement("input");
+      inputNama.type = "text";
+      inputNama.name = "nama";
+      inputNama.id = "nama";
+      inputNama.placeholder = "masukan nama";
+      inputNama.required = true;
+
+      const labelUmur = document.createElement("label");
+      labelUmur.setAttribute("for", "umur");
+      labelUmur.textContent = "Berapa umur anda?";
+      labelUmur.style.display = "flex";
+      const inputUmur = document.createElement("input");
+      inputUmur.type = "number";
+      inputUmur.name = "umur";
+      inputUmur.id = "umur";
+      inputUmur.required = true;
+
+      const labelJenisKelamin = document.createElement("label");
+      labelJenisKelamin.style.display = "flex";
+      labelJenisKelamin.textContent = "Apa jenis kelamin anda?";
+      const radioMan = document.createElement("input");
+      radioMan.type = "radio";
+      radioMan.name = "jenis";
+      radioMan.id = "laki-laki";
+      const labelMan = document.createElement("label");
+      labelMan.name = "jenis";
+      labelMan.setAttribute("for", "laki-laki");
+      labelMan.textContent = "Laki-laki";
+
+      const radioWoman = document.createElement("input");
+      radioWoman.type = "radio";
+      radioWoman.name = "jenis";
+      radioWoman.id = "perempuan";
+      const labelWoman = document.createElement("label");
+      labelWoman.name = "jenis";
+      labelWoman.setAttribute("for", "perempuan");
+      labelWoman.textContent = "Perempuan";
+
+      const isSmoking = document.createElement("label");
+      isSmoking.style.display = "flex";
+      isSmoking.textContent = "Apakah anda perokok?";
+      const radioYa = document.createElement("input");
+      radioYa.type = "radio";
+      radioYa.name = "rokok";
+      radioYa.id = "ya";
+      const labelYa = document.createElement("label");
+      labelYa.name = "rokok";
+      labelYa.setAttribute("for", "ya");
+      labelYa.textContent = "Ya";
+
+      const radioTidak = document.createElement("input");
+      radioTidak.type = "radio";
+      radioTidak.name = "rokok";
+      radioTidak.id = "tidak";
+      const labelTidak = document.createElement("label");
+      labelTidak.name = "rokok";
+      labelTidak.setAttribute("for", "tidak");
+      labelTidak.textContent = "Tidak";
+
+      const rokokApa = document.createElement("label");
+      rokokApa.textContent =
+        "Jika Anda perokok, rokok apa yang anda pernah coba?";
+      rokokApa.style.display = "flex";
+      const inputGudang = document.createElement("input");
+      inputGudang.type = "checbox";
+
+      div1.appendChild(form);
+      form.appendChild(labelNama);
+      form.appendChild(inputNama);
+      form.appendChild(labelUmur);
+      form.appendChild(inputUmur);
+      form.appendChild(labelJenisKelamin);
+      form.appendChild(radioMan);
+      form.appendChild(labelMan);
+      form.appendChild(radioWoman);
+      form.appendChild(labelWoman);
+
+      form.appendChild(isSmoking);
+      form.appendChild(radioYa);
+      form.appendChild(labelYa);
+
+      form.appendChild(radioTidak);
+      form.appendChild(labelTidak);
+
+      form.appendChild(rokokApa);
+
+      document.body.appendChild(h1);
+      document.body.appendChild(div1);
+    </script>
+  </body>
 </html>
