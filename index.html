@@ -84,8 +84,52 @@
       rokokApa.textContent =
         "Jika Anda perokok, rokok apa yang anda pernah coba?";
       rokokApa.style.display = "flex";
+
       const inputGudang = document.createElement("input");
-      inputGudang.type = "checbox";
+      inputGudang.type = "checkbox";
+      inputGudang.id = "gudang";
+      const labelGudang = document.createElement("label");
+      labelGudang.textContent = "Gudang Garam";
+      labelGudang.setAttribute("for", "gudang");
+      const div2 = document.createElement("div");
+      div2.append(inputGudang, labelGudang);
+
+      const inputLucky = document.createElement("input");
+      inputLucky.type = "checkbox";
+      inputLucky.id = "lucky";
+      const labelLucky = document.createElement("label");
+      labelLucky.textContent = "lucky Strike";
+      labelLucky.setAttribute("for", "lucky");
+      const div3 = document.createElement("div");
+      div3.append(inputLucky, labelLucky);
+
+      const inputMalboro = document.createElement("input");
+      inputMalboro.type = "checkbox";
+      inputMalboro.id = "malboro";
+      const labelMarlboro = document.createElement("label");
+      labelMarlboro.textContent = "Marlboro";
+      labelMarlboro.setAttribute("for", "malboro");
+      const div4 = document.createElement("div");
+      div4.append(inputMalboro, labelMarlboro);
+
+      const inputEsse = document.createElement("input");
+      inputEsse.type = "checkbox";
+      inputEsse.id = "esse";
+      const labelEsse = document.createElement("label");
+      labelEsse.textContent = "Esse";
+      labelEsse.setAttribute("for", "esse");
+      const div5 = document.createElement("div");
+      div5.append(inputEsse, labelEsse);
+
+      const reset = document.createElement("button");
+      reset.textContent = "Reset";
+      reset.type = "reset";
+      reset.style.marginRight = "10px";
+      const submit = document.createElement("button");
+      submit.textContent = "Submit";
+      submit.type = "submit";
+      const div6 = document.createElement("div");
+      div6.append(reset, submit);
 
       div1.appendChild(form);
       form.appendChild(labelNama);
@@ -106,6 +150,11 @@
       form.appendChild(labelTidak);
 
       form.appendChild(rokokApa);
+      form.appendChild(div2);
+      form.appendChild(div3);
+      form.appendChild(div4);
+      form.appendChild(div5);
+      form.appendChild(div6);
 
       document.body.appendChild(h1);
       document.body.appendChild(div1);
